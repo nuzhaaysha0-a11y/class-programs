@@ -1,23 +1,17 @@
 #include<stdio.h>
-void main()
+#include<string.h>
+int main()
 {
-int n,rev=0,rem,temp;
-printf("enter the number");
-scanf("%d",&n);
-temp=n;
-while(n!=0)
+char str1[20],str2[20];
+int i=0;
+printf("enter the string\n");
+scanf("%s",str1);
+while(str1[i]!='\0')
 {
-rem=n%10;
-rev=(rev*10)+rem;
-n=n/10;
+str2[i]=str1[i];i++;
 }
-if(rev==temp)
-{
-printf("the number is palindrome");
+str2[i]!='\0';
+printf("the orginal string=%s",str1);
+printf("the copied string=%s",str2);
+return 0;
 }
-else
-{
-printf("is not palindrome");
-}
-}
-
