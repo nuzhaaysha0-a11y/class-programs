@@ -1,16 +1,17 @@
 #include<stdio.h>
-#include<string.h>
 void main()
 {
-char str1[20],str2[20];
-int k;
-printf("enter the string\n");
-scanf("%s",str1);
-printf("enter the string\n");
-scanf("%s",str2);
-k=strcmp(str1,str2);
-if(k==0)
-printf("strings are same");
-else
-printf("string are not same");
+int length,width,a,b,rem;
+printf("enter  the length of floor in cm:");
+scanf("%d",&length);
+printf("enter the width of floor in cm:");
+scanf("%d",&width);
+a=length;
+b=width;
+while(b!=0)
+{
+rem=a%b;
+b=rem;
+}
+printf("largest possible square tile size=%d\n",a);
 }
